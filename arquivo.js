@@ -41,7 +41,7 @@ function pegarValor(){
 
  }   
 
-*/
+
 
 
 
@@ -52,8 +52,16 @@ function soma(a, b){
     return a + b;
     
 }
+    */
  
+const caixa = document.getElementById("main-input");
 
+caixa.placeholder="agora e isso"
+
+const para = document.getElementById("para");
+//aqui da para mudar os elementos do html sem ir para o html 
+para.textContent = "mudei de texto"
+// usando o .textContet para fazer a alteracao do paragrafo sem ter que ir no html 
 
 
 
