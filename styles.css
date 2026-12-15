@@ -1,0 +1,46 @@
+body{
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(to right, #ff0000, #ff9900, #ffff00, #00ff00, #0000ff, #4b0082, #8f00ff);
+    
+}
+    
+     
+h1{
+    color: blue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+p{
+    color:blueviolet;
+    margin:auto;
+   
+}
+
+.btn-js{
+    
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    
+    
+
+}
+
+.main-input{
+   
+   
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+
